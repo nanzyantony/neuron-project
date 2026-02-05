@@ -15,7 +15,7 @@ This repository contains my work on low-power neuron model design.
 
 ## Tools
 - Python
-- MATLAB / SPICE (planned)
+
 
 ## Author
 Nancy Antony
